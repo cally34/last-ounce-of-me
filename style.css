@@ -1,0 +1,68 @@
+:root{--paper:#eadfc4;--ink:#231d1b;--wine:#7b1e2b;--dusk:#2b3445;--blue:#8697a8;--gold:#d9ad55}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{min-height:100vh;overflow-x:hidden;background:var(--dusk) radial-gradient(#eadfc455 1px,transparent 1.5px) 0 0/43px 47px;color:var(--ink);font:17px/1.6 'Special Elite','Courier New',monospace}
+/* film grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.16;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main{position:relative;z-index:1;max-width:640px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 16px calc(210px + env(safe-area-inset-bottom))}
+.screen{text-align:center;transition:opacity .25s,transform .25s;animation:in .5s}
+main.out .screen{opacity:0;transform:translateY(10px)}
+@keyframes in{from{opacity:0}}
+
+#home,.paper,.envelope{background:var(--paper) linear-gradient(105deg,transparent 30%,#fff5 31%,transparent 45%,#6b4a2015 62%,transparent 63%);box-shadow:4px 6px 0 #0006,inset 0 0 50px #8a642e55}
+#home{padding:24px 10px 30px;transform:rotate(-.6deg)}
+#home::before,.paper::before{content:"";position:absolute;top:-9px;left:50%;width:96px;height:24px;margin-left:-48px;background:#d9ad5599;transform:rotate(-3deg)}
+#home,.paper{position:relative}
+#tulips{display:flex;justify-content:center;align-items:flex-end;cursor:pointer}
+#tulips pre{font:bold clamp(7px,2.55vw,14px)/1.15 'Courier Prime',Consolas,Menlo,monospace;text-align:left;margin:0 -.5ch;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+#tulips span{opacity:0;animation:appear .6s forwards}
+.head{color:var(--wine)}.stem{color:#4d5c43}
+@keyframes appear{to{opacity:1}}
+@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.checks{height:24px;margin:0 0 16px;background:conic-gradient(var(--ink) 25%,transparent 0 50%,var(--ink) 0 75%,transparent 0) 0 0/24px 24px}
+h1,h2{font:700 clamp(34px,9vw,52px)/1.1 'Caveat',cursive;color:var(--wine);overflow-wrap:anywhere}
+#subtitle{margin:8px 0 20px;min-height:3.2em}
+.btn,#tap{display:inline-block;background:var(--wine);color:var(--paper);border:2px dashed var(--paper);outline:3px solid var(--wine);padding:12px 24px;font:inherit;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover,.envelope:hover{transform:rotate(-2deg) scale(1.03)}
+.back{display:inline-block;background:var(--paper);color:var(--ink);padding:10px 14px;margin-bottom:18px;transform:rotate(-1deg)}
+#letters h2{color:var(--paper)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:18px;margin-top:18px}
+.envelope{display:block;padding:54px 8px 14px;color:var(--ink);text-decoration:none;position:relative;transition:transform .2s;overflow-wrap:anywhere}
+.envelope::before{content:"";position:absolute;inset:0 0 auto;height:46px;background:#c9b48c;clip-path:polygon(0 0,100% 0,50% 100%)}
+.envelope::after{content:"♥";position:absolute;top:24px;left:0;right:0;color:var(--wine);font-size:26px}
+.envelope b{display:block;font:700 28px/1.1 'Caveat',cursive}
+.paper{text-align:left;padding:34px 22px 44px;transform-origin:top;animation:unfold .8s ease-out}
+@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(-55deg)}}
+#body{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:16px;font-size:18px;line-height:32px;background:repeating-linear-gradient(transparent 0 31px,#8697a855 31px 32px)}
+.heart{float:right;background:none;border:0;color:var(--wine);font-size:36px;min-width:48px;cursor:pointer;animation:float 4s ease-in-out infinite alternate}
+
+#sky{position:fixed;inset:0;pointer-events:none}
+#sky i,#sky pre,.star{position:absolute;animation:float 7s ease-in-out infinite alternate}
+.moon{top:5%;right:6%;width:54px;height:54px;border-radius:50%;box-shadow:-13px 9px 0 var(--gold)}
+.planet{top:48%;left:3%;width:34px;height:34px;border-radius:50%;background:var(--blue)}
+.planet::after{content:"";position:absolute;inset:11px -15px;border:2px solid var(--paper);border-radius:50%;transform:rotate(-20deg)}
+#sky .cat{right:3%;bottom:230px;color:var(--paper);line-height:1.1}
+.star{color:var(--gold);pointer-events:auto;cursor:pointer;animation:twinkle 3s infinite alternate!important}
+.pop{position:fixed;z-index:10;color:var(--wine);font-size:24px;pointer-events:none;text-shadow:0 0 3px var(--paper);animation:pop 1.2s forwards}
+@keyframes float{to{transform:translateY(12px) rotate(4deg)}}
+@keyframes twinkle{from{opacity:.2}}
+@keyframes pop{to{opacity:0;transform:translate(var(--x),-90px)}}
+
+#player{position:fixed;z-index:5;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));max-width:620px;margin:auto;background:var(--ink);color:var(--paper);border:2px solid var(--paper);padding:10px}
+#tap{position:absolute;bottom:calc(100% + 10px);left:50%;translate:-50%;white-space:nowrap}
+.row{display:flex;align-items:center;gap:8px}
+#disc{flex:none;width:50px;height:50px;border-radius:50%;overflow:hidden;background:radial-gradient(var(--paper) 12%,var(--wine) 13% 35%,#000 36% 42%,#444 43%,#000 60%);border:1px solid var(--blue)}
+#disc img{width:100%;height:100%;object-fit:cover}
+.playing #disc{animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.info{flex:1;min-width:0;line-height:1.25}
+.info b,.info span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.info span{font-size:13px;color:var(--blue)}
+#player .row button{background:none;border:1px solid var(--blue);color:var(--paper);min-width:40px;height:40px;font:inherit;cursor:pointer}
+.small{font-size:12px;margin-top:4px}
+input[type=range]{accent-color:var(--gold);height:32px;min-width:0}
+#seek{flex:1}#volume{width:70px}
+#player .small button{font-size:12px;padding:0 6px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#tulips span{opacity:1}}
+.info span{white-space:normal;overflow-wrap:anywhere}

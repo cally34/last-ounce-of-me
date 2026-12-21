@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>a letter for you</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Courier+Prime&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true">
+  <i class="moon"></i><i class="planet"></i>
+  <pre class="cat"> /\_/\
+( -.- )
+ > ^ <  </pre>
+</div>
+
+<main>
+  <section id="home" class="screen">
+    <div id="tulips" role="img" aria-label="Tulips made of text characters"></div>
+    <div class="checks"></div>
+    <h1 id="greeting"></h1>
+    <p id="subtitle"></p>
+    <a class="btn" href="#letters" id="open"></a>
+  </section>
+
+  <section id="letters" class="screen" hidden>
+    <a class="back" href="#">back to the tulips</a>
+    <h2 id="listTitle"></h2>
+    <div id="list"></div>
+  </section>
+
+  <section id="reader" class="screen" hidden>
+    <a class="back" href="#letters">back to all letters</a>
+    <article class="paper">
+      <button class="heart" aria-label="send hearts">♥</button>
+      <time id="date"></time>
+      <h2 id="title"></h2>
+      <div id="body" title="tap to show everything"></div>
+    </article>
+  </section>
+</main>
+
+<aside id="player" aria-label="music player">
+  <button id="tap" hidden>♫ tap to play music</button>
+  <div class="row">
+    <div id="disc"><img id="cover" alt=""></div>
+    <div class="info"><b id="song"></b><span id="artist" aria-live="polite"></span></div>
+    <div class="controls">
+      <button id="prev" aria-label="previous song">⏮&#xFE0E;</button>
+      <button id="play" aria-label="play">▶&#xFE0E;</button>
+      <button id="next" aria-label="next song">⏭&#xFE0E;</button>
+    </div>
+  </div>
+  <div class="row small">
+    <span id="now">0:00</span>
+    <input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="song progress">
+    <span id="total">0:00</span>
+    <button id="mute">mute</button>
+    <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="volume">
+  </div>
+</aside>
+<audio id="audio" preload="metadata"></audio>
+<script src="script.js"></script>
+</body>
+</html>
