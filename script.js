@@ -1,7 +1,7 @@
 /* ========= CUSTOMIZE EVERYTHING HERE ========= */
 const site = {
   greeting: "for you, my honey",
-  subtitle: "i grew these for you. like my love, they never wilt.",
+  subtitle: "i grew your favorite—tulips. like my love, they never wilt.",
   button: "open your letters",
   listTitle: "pick a letter"
 };
@@ -26,7 +26,7 @@ const letters = [
 // Add songs here. File names are case-sensitive once online.
 const playlist = [
   { title: "Nothing", artist: "Steve Lacy", cover: "images/album-covers/steve.png", audio: "music/nothing.mp3" },
-  { title: "Another Song", artist: "Another Artist", cover: "images/album-covers/cover2.jpg", audio: "music/song2.mp3" }
+  { title: "Who Knows", artist: "Daniel Caesar", cover: "images/album-covers/daniel.png", audio: "music/Who Knows.mp3" }
 ];
 /* ========= END OF CUSTOMIZING ========= */
 
