@@ -1,7 +1,7 @@
 /* ========= CUSTOMIZE EVERYTHING HERE ========= */
 const site = {
-  greeting: "for you, my love",
-  subtitle: "i grew these for you. they never wilt.",
+  greeting: "for you, my honey",
+  subtitle: "i grew these for you. like my love, they never wilt.",
   button: "open your letters",
   listTitle: "pick a letter"
 };
@@ -9,17 +9,17 @@ const site = {
 // Add a letter by copying a { ... }, block. Write between the backticks ` `.
 const letters = [
   { title: "letter 1", date: "december 21, 2026", typewriter: true, content: `
-    my love,
+    my honey,
 
-    write your custom message here.
+    sorry
 
     i love you, always.
   ` },
   { title: "letter 2", date: "another special day", content: `
-    write another custom message here.
+    wala pa
   ` },
   { title: "letter 3", date: "when you miss me", content: `
-    and another one here.
+    wala pa
   ` }
 ];
 
