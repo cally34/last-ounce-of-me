@@ -8,7 +8,7 @@ const site = {
 
 // Add a letter by copying a { ... }, block. Write between the backticks ` `.
 const letters = [
-  { title: "Merry Christmas but I called", date: "december 21, 2026", typewriter: true, content: `
+  { title: "Merry Christmas but I called", date: "december 25, 2026", typewriter: true, content: `
     (Tap or click on this letter to skip animation :> )
 
   Before you read this, I have one small request, hun. Please don't show this letter to your friends or share it with anyone else. This is something personal and special that I wrote for you, and I hope you can keep it between us. I put a lot of thought and feelings into every word, so it would mean a lot to me if you kept it that way. Thank you for understanding.
