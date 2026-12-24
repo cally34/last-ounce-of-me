@@ -8,19 +8,48 @@ const site = {
 
 // Add a letter by copying a { ... }, block. Write between the backticks ` `.
 const letters = [
-  { title: "letter 1", date: "december 21, 2026", typewriter: true, content: `
-    my honey,
+  { title: "Merry Christmas but I called", date: "december 21, 2026", typewriter: true, content: `
+    (Tap or click on this letter to skip animation :> )
 
-    sorry
+  Before you read this, I have one small request, hun. Please don't show this letter to your friends or share it with anyone else. This is something personal and special that I wrote for you, and I hope you can keep it between us. I put a lot of thought and feelings into every word, so it would mean a lot to me if you kept it that way. Thank you for understanding.
+  Hello, hun and Merry Christmas!
 
-    i love you, always.
+
+I hope you're doing well. I hope life has been kinder to you lately, that you're taking care of yourself, and that you're still finding reasons to smile even on the days when things get difficult. I hope you're making progress with your dreams, enjoying the little things, and becoming the person you've always wanted to be. You deserve to experience all the beautiful things life has to offer, and I genuinely hope you get to experience them.
+
+It's strange how life can change so much in such a short amount of time. There was a time when telling you about my day was something I never had to think twice about. I would see something interesting, hear a song, or experience something funny, and immediately imagine how I would tell you about it. Sometimes, I still find myself wondering what you would say about certain things or what your reaction would be. Some habits become so natural that even when everything changes, a part of you still remembers them.
+
+Three years is a long time to share your life with someone. We built routines, created memories, made plans, and imagined a future that we genuinely believed we would experience together. I still remember our first meetup, the places we visited, our favorite drinks, the conversations that lasted for hours, and all those little moments that probably seemed ordinary to everyone else. To me, they meant so much because I got to experience them with you.
+
+I still think about the dreams we used to talk about. You wanted to live somewhere beside the beach, while I wanted to experience life in Iceland. We had our own ideas of what our future would look like, and I remember how easily we could spend time talking about a life that hadn't even happened yet. It's funny how we could imagine so much together, from the places we'd live to the simplest things we'd do every day. I wonder what those conversations would look like now, knowing everything we've been through.
+
+I also hope you still remember the songs I played and sang for you. I put so much of myself into those moments, hoping that the music would express the things I sometimes struggled to say. I hope you never thought those efforts were meaningless. Every song, every little gift, every flower, and every meal I prepared came from a genuine desire to make you happy. I wasn't always good at expressing myself, but I tried to show you how much you meant to me through the things I knew how to do.
+
+I know we weren't perfect. We had our arguments, misunderstandings, differences, and moments when we didn't know how to understand each other. There were times when I hurt you, and times when I was hurt, too. I wish I had handled certain situations better, listened more carefully, and learned how to express my feelings without allowing my emotions to take over. I also wish we had found a better way to understand each other's struggles instead of letting them become reasons to hurt one another. I have a lot to reflect on, and I know there are lessons from our relationship that I will carry with me for a long time.
+
+Despite everything, I don't want to remember us only through the painful things that happened. I want to remember the laughter, the affection, the late-night conversations, the music, the little adventures, and the dreams we once shared. I want to remember that there was a time when we made each other happy, when even the simplest moments felt special, and when we genuinely believed we would have more years ahead of us.
+
+You taught me so much about life, hun. You taught me to appreciate the little things, to be kinder, to understand different perspectives, and to cherish the people who matter most. You also made me discover parts of myself I never really knew existed. I used to think romance movies were silly, and now here I am, writing letters and finding meaning in songs I probably wouldn't have listened to before. It's funny how one person can change the way you see so many things.
+
+I know I've said before that I wanted to spend my life with you. I meant it. I was ready to experience the ordinary days, the difficult seasons, the unexpected adventures, and everything else that came with building a life together. I know that life doesn't always follow the plans we make, and sometimes even people who love each other deeply find themselves going in different directions. Still, I hope that what we shared won't become something we only remember with sadness.
+
+I don't know what the future holds for either of us. Maybe life has different plans, maybe we're meant to continue growing separately, or maybe there are still things neither of us has completely understood about what happened between us. I sometimes wonder whether two people who once knew each other so well can meet again someday, not necessarily as the same people they used to be, but as people who have grown, learned, and understood themselves a little better. I wonder what it would be like to have a conversation without carrying all the hurt from the past, to see how much we've changed, and to discover whether there's still something worth understanding between us. I'm not expecting anything from you, and I don't want you to feel that you owe me an answer. It's simply something that crosses my mind from time to time.
+
+For now, I hope you're happy. I hope you're surrounded by people who appreciate you, that you never give up on your dreams, and that you always find the strength to face whatever comes your way. Please take care of yourself, be kind to yourself, and never forget that your life has so much more waiting for you.
+
+As for me, I'm learning to move forward, too. I'm learning to build new routines, enjoy things on my own, and make memories outside the life I once knew with you. It hasn't always been easy, but I know I have to keep growing. I want to become a better person, not just because of what happened between us, but because there are still so many things I want to accomplish in life.
+
+I don't regret having met you, hun. Even though things didn't turn out the way we once hoped, I'm grateful that our paths crossed and that I got to experience those three years with you. I hope that when you look back on that part of your life, you remember that there was genuine happiness in it, too.
+
+Thank you for being part of my life, for the memories, the lessons, the laughter, and the love. I hope the future is kind to you, wherever it takes you.
+
+Take care always, hun.
+
+With all the love and gratitude I still carry,
+
+Goodbye for now..
   ` },
-  { title: "letter 2", date: "another special day", content: `
-    wala pa
-  ` },
-  { title: "letter 3", date: "when you miss me", content: `
-    wala pa
-  ` }
+
 ];
 
 // Add songs here. File names are case-sensitive once online.
@@ -82,7 +111,7 @@ function type(el, text, animate) {
   timer = setInterval(() => {
     if (n >= chars.length) return clearInterval(timer);
     el.textContent += chars[n++];
-  }, 35);
+  }, 10);
 }
 
 // Removes the code indentation but keeps your line breaks
